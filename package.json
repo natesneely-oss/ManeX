@@ -1,0 +1,24 @@
+{
+  "name": "manex",
+  "version": "1.0.0",
+  "description": "Prototype backend scaffolding for the ManeX AI-powered video editing platform.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node scripts/run-dev.js",
+    "dev:server": "node src/server.js",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "lint": "node scripts/check-env.js",
+    "start": "node src/server.js",
+    "test": "node scripts/check-env.js",
+    "view": "node scripts/view-app.js"
+  },
+  "keywords": [
+    "video",
+    "editing",
+    "ai",
+    "manex"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs"
+}
